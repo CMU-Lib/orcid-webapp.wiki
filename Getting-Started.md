@@ -15,11 +15,23 @@ don't have to worry about making a mess of things.  the default.
 
 >DEBUG = true will print a bunch of debugging info before the page renders.
 
+To get started, you need to put your sandbox credentials in:
+>} else {  //sandbox credentials:                                                                     
+> define('OAUTH_CLIENT_ID', 'XXXX-XXXX-XXXX-XXXX');                                              
+> define('OAUTH_CLIENT_SECRET', 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'); 
+
+and your WEBAPP_LOCATION
+>define('WEBAPP_LOCATION', 'orcid.university.edu/path/to/the/location');
+
+
+
+
 Shibboleth is now optional for testing, and it will use 'fake_name@university.edu' if
 it is being run outside of a Shibboleth environment.
 
 LDAP is also be optional, and fake values will be used for that, too.
->Note: Shib & LDAP are optional _ONLY_ if the system is NOT in ORCID_PRODUCTION mode.
+
+_Note: Shib & LDAP are optional ONLY_ if the system is **NOT in ORCID_PRODUCTION mode**.
 
 So you should be able to just drop these files  on a webserver, add your sandbox credentials,
 set the WEBAPP_LOCATION & start playing with it.
