@@ -1,18 +1,19 @@
 The main index.html file lets you choose to create an ORCID or link an existing one.
-These go to app/create.php & app/link.php
-app/ is Shibboleth-protected, so the pages there will have access to your
+These go to **app/create.php** & **app/link.php**
+
+**app/** is Shibboleth-protected, so the pages there will have access to your
 Shibboleth credentials.  These are used to lookup your info in LDAP.
 
 ORCID-webapp structure:
-  index.html           (homepage & choose create or link)
-  claimed.php          (called by orcid server when user uses orcid first time -out of Shibboleth)
-  app/
-      index.html       (redirect to top)
-      _config.php      (parameters & log functions)
-      callback.php     (page to go to after link success)
-      create.php       (user confirm data to create)
-      create_done.php  (use create data, POST to ORCID, add info to IDM & report results)
-      link.php         (link user with their existing orcid, goto callback.php after)
+`  index.html           (homepage & choose create or link)`
+  `claimed.php          (called by orcid server when user uses orcid first time -out of Shibboleth)`
+  `app/`
+      `index.html       (redirect to top)`
+      `_config.php      (parameters & log functions)`
+      `callback.php     (page to go to after link success)`
+      `create.php       (user confirm data to create)`
+      `create_done.php  (use create data, POST to ORCID, add info to IDM & report results)`
+      `link.php         (link user with their existing orcid, goto callback.php after)`
 
 -create a new ORCID
 The create.php page displays the info that will be submitted to ORCID.
