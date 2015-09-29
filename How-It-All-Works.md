@@ -8,12 +8,12 @@ ORCID-webapp structure:
 * index.html           (homepage & choose create or link)
 * claimed.php          (called by orcid server when user uses orcid first time -out of Shibboleth)
 * app/
-      * * index.html       (redirect to top)
-* *       _config.php      (parameters & log functions)
-* *       callback.php     (page to go to after link success)
-* *       create.php       (user confirm data to create)
-* *       create_done.php  (use create data, POST to ORCID, add info to IDM & report results)
-* *       link.php         (link user with their existing orcid, goto callback.php after)
+  * index.html       (redirect to top)
+  *       _config.php      (parameters & log functions)
+  *       callback.php     (page to go to after link success)
+  *       create.php       (user confirm data to create)
+  *       create_done.php  (use create data, POST to ORCID, add info to IDM & report results)
+  *       link.php         (link user with their existing orcid, goto callback.php after)
 
 -create a new ORCID
 The create.php page displays the info that will be submitted to ORCID.
