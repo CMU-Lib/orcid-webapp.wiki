@@ -1,4 +1,4 @@
-START BY
+## Getting Started
 
 1) getting your sandbox credentials
   At https://orcid.org/content/register-client-application-sandbox
@@ -20,7 +20,7 @@ To get started, you need to put your sandbox credentials in:
 > define('OAUTH_CLIENT_ID', 'XXXX-XXXX-XXXX-XXXX');                                              
 > define('OAUTH_CLIENT_SECRET', 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'); 
 
-and your WEBAPP_LOCATION
+and your WEBAPP_LOCATION, the server and path to this webapp
 >define('WEBAPP_LOCATION', 'orcid.university.edu/path/to/the/location');
 
 
