@@ -1,4 +1,4 @@
-## Getting Started
+## Configuration
 
 1) getting your sandbox credentials
   At https://orcid.org/content/register-client-application-sandbox
